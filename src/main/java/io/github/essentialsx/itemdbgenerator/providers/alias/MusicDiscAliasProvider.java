@@ -84,6 +84,7 @@ public class MusicDiscAliasProvider extends CompoundAliasProvider {
         TEARS("MUSIC_DISC_TEARS", "tears", "ghast"),
         LAVA_CHICKEN("MUSIC_DISC_LAVA_CHICKEN", "lavachicken", "lava", "chicken", "lchicken", "lchick"),
         BOUNCE("MUSIC_DISC_BOUNCE", "bounce", "bouncy"),
+        FLURRY("MUSIC_DISC_FLURRY", "flurry", "igloo"),
         ;
 
         private final Pattern regex;
