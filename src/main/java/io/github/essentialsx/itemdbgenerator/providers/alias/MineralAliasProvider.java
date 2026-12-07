@@ -78,6 +78,8 @@ public class MineralAliasProvider extends CompoundAliasProvider {
         CHISELED_TUFF(null, "{CHISELED}tuff", "{CHISELED}tuf"),
         CHISELED_SULFUR(null, "{CHISELED}sulfur", "{CHISELED}sulf"),
         CHISELED_CINNABAR(null, "{CHISELED}cinnabar", "{CHISELED}cinn", "{CHISELED}cinnab", "{CHISELED}cbar"),
+        CHISELED_PACKED_ICE(null, "{CHISELED}{PACKED}ice", "{CHISELED}pice", "{PACKED}{CHISELED}ice"),
+        CHISELED_SOULSHALE(null, "{CHISELED}soulshale", "{CHISELED}sshale", "{CHISELED}shale"),
         CRACKED_NETHER_BRICK(null, "{CRACKED}nbr", "{CRACKED}nbrick", "{CRACKED}nethbr", "{CRACKED}nethbrick", "{CRACKED}netherbr", "{CRACKED}netherbrick"),
         CRACKED_POLISHED_BLACKSTONE(null, "{CRACKED}{POLISHED}blstone", "{CRACKED}{POLISHED}blst", "{CRACKED}{POLISHED}blackstone", "{POLISHED}{CRACKED}blstone", "{POLISHED}{CRACKED}blst", "{POLISHED}{CRACKED}blackstone"),
         CRACKED_DEEPSLATE_BRICKS(null, "{CRACKED}deepslatebricks", "{CRACKED}dslatebricks", "{CRACKED}slatebricks", "{CRACKED}deepslatebr", "{CRACKED}dslatebr", "{CRACKED}slatebr"),
@@ -105,6 +107,8 @@ public class MineralAliasProvider extends CompoundAliasProvider {
         POLISHED_TUFF(null, "{POLISHED}tuff", "{POLISHED}tuf"),
         POLISHED_SULFUR(null, "{POLISHED}sulfur", "{POLISHED}sulf"),
         POLISHED_CINNABAR(null, "{POLISHED}cinnabar", "{POLISHED}cinn", "{POLISHED}cinnab", "{POLISHED}cbar"),
+        POLISHED_CALCITE_BRICK(null, "{POLISHED}calcitebricks", "{POLISHED}calcitebr", "{POLISHED}calcbricks", "{POLISHED}calcbr"),
+        POLISHED_CALCITE(null, "{POLISHED}calcite", "{POLISHED}calc"),
         DRIPSTONE(null, "dripstone", "drip"),
         COBBLESTONE(null, "cobble", "cstone", "cs", "cst"),
         ANDESITE(null, "astone", "andstone", "and"),
@@ -137,6 +141,10 @@ public class MineralAliasProvider extends CompoundAliasProvider {
         POTENT_SULFUR(null, "potentsulfur", "potentsulf"),
         SULFUR(null, "sulfur", "sulf"),
         CINNABAR(null, "cinnabar", "cinn", "cinnab", "cbar"),
+        CALCITE(null, "calcite", "calc"),
+        PACKED_ICE_BRICK(null, "{PACKED}icebricks", "{PACKED}icebr", "picebricks", "picebr", "icebricks", "icebrick", "icebr"),
+        PACKED_ICE(null, "{PACKED}ice", "pice"),
+        SNOW_BRICK(null, "snowbricks", "snowbr"),
         ;
 
         private final Pattern regex;
