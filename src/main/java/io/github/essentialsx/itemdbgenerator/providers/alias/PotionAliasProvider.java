@@ -72,6 +72,7 @@ public class PotionAliasProvider implements AliasProvider {
         WEAVING("weave"),
         OOZING("ooze"),
         INFESTED("infest"),
+        FREEZING("freeze", "frost", "ice"),
         ;
 
         private final String[] names;
