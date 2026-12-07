@@ -32,6 +32,7 @@ public class FixedAliasProvider implements AliasProvider {
         add(Material.BEACON, "beaconblock");
         add(Material.CHIPPED_ANVIL, "slightlydamagedanvil", "slightdamageanvil");
         add(Material.DAMAGED_ANVIL, "verydamagedanvil");
+        add(Material.STRAW_BED, "haybed", "haybalebed");
         // == Dirt ==
         add(Material.GRASS_BLOCK, "greendirt", "greenearth", "greenland");
         add(Material.DIRT_PATH, "path", "gpath", "grasspath", "grass_path", "minecraft:grass_path", "dpath");
@@ -93,6 +94,9 @@ public class FixedAliasProvider implements AliasProvider {
         add(Material.COBWEB, "spiderweb", "sweb", "cweb", "web");
         add(Material.IRON_BARS, "ironbarsb", "ironbarsblock", "ironfence", "metalbars", "metalbarsb", "metalbarsblock", "metalfence", "jailbars", "jailbarsb", "jailbarsblock", "jailfence", "mbars", "mbarsb", "mbarsblock", "mfence", "jbars", "jbarsb", "jbarsblock", "ibars", "ibarsb", "ibarsblock", "ifence");
         add(Material.ICE, "frozenwater", "waterfrozen", "freezewater", "waterfreeze");
+        add(Material.BRITTLE_ICE, "brittle", "brice", "thinice", "fragileice");
+        add(Material.ICE_CRYSTAL, "icecrystals", "icrystal", "frostcrystal");
+        add(Material.ICICLE, "icicles", "icespike", "ispike");
         add(Material.HAY_BLOCK, "hay", "haybale", "baleofhay", "hayofbale");
         add(Material.RESIN_BRICK, "resbrick", "rbrick");
         add(Material.RESIN_BRICKS, "resbricks", "rbricks");
@@ -135,6 +139,10 @@ public class FixedAliasProvider implements AliasProvider {
         add(Material.PALE_MOSS_CARPET, "pmosscarpet", "palemossfloor", "pmossfloor");
         add(Material.WILDFLOWERS, "wildflower", "wflowers", "wflower");
         add(Material.LEAF_LITTER, "litter", "llitter", "leaflit", "spottedleaf");
+        add(Material.GOLDEN_DANDELION, "goldenflower", "goldflower", "gflower", "gdandelion");
+        add(Material.POTTED_GOLDEN_DANDELION, "pottedgoldenflower", "pottedgoldflower", "potgflower", "pottedgdandelion");
+        add(Material.RED_SHRUB, "rshrub");
+        add(Material.SHELF_MUSHROOM, "shelfshroom");
         // == Minerals ==
         add(Material.RESIN_CLUMP, "resclump", "rclump");
         // == Tools and Combat ==
@@ -143,6 +151,7 @@ public class FixedAliasProvider implements AliasProvider {
         add(Material.SPYGLASS, "magnifyingglass", "lens", "eyesgozoom");
         add(Material.RECOVERY_COMPASS, "recompass");
         add(Material.OMINOUS_TRIAL_KEY, "ominouskey");
+        add(Material.ICE_BALL, "iball", "frostball", "frozenball");
         // == Crops ==
         add(Material.CARVED_PUMPKIN, "hollowpumpkin", "cutpumpkin", "oldpumpkin", "legacypumpkin");
         add(Material.JACK_O_LANTERN, "pumpkinlantern", "glowingpumpkin", "lightpumpkin", "jpumpkin", "plantren", "glowpumpkin", "gpumpkin", "lpumpkin");
